@@ -1,0 +1,693 @@
+{
+  "units": [
+    {
+      "id": "fund",
+      "name": "Fundamentals of Cyber Security",
+      "short": "FoCS",
+      "codes": "VU23213, VU23214, VU23217",
+      "labPrefix": "C1",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/1.%20Fundamentals%20of%20Cyber%20Security_Cloudlabs?d=wc6963d309e744415ad62d9a50c2dec5e&csf=1&web=1&e=MKbGI7",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Fundamentals%20of%20Cyber%20Security?d=w4303807d53544d8c8f716e90f0c4e582&csf=1&web=1&e=zLLih0"
+    },
+    {
+      "id": "pentest",
+      "name": "Network and Web Pentesting",
+      "short": "NWPT",
+      "codes": "VU23215, VU23222",
+      "labPrefix": "C2",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/2.%20Network%20and%20Web%20Pentesting_Cloudlabs?d=w91251d1f37f34eb9872cbbccdfcbba2d&csf=1&web=1&e=1CRPhF",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Network%20and%20Web%20Pentesting?d=wa26ca836bb634266b9d1b74088f6c4b0&csf=1&web=1&e=Q1eRlD"
+    },
+    {
+      "id": "nsda",
+      "name": "Network Security and Data Analysis",
+      "short": "NSDA",
+      "codes": "VU23216, VU23218",
+      "labPrefix": "C3",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/3.%20Network%20Security%20and%20DataAnalysis_Cloudlabs?d=w00c800eaaa184b1e98069c0f657c522f&csf=1&web=1&e=87bNxr",
+      "assessmentFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/3.%20Assessments/Net%20Sec%20and%20Data%20Analysis?d=w0153cf8d439745bf90b0ed2168c24746&csf=1&web=1&e=6i0Gde"
+    },
+    {
+      "id": "automate",
+      "name": "Automate Pentesting",
+      "codes": "ICTPRG434, VU23226",
+      "labPrefix": "C4",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/4.%20Automate%20Pentesting_Cloudlabs?d=w482587f2f08946a4b57bdd5bac0f7b90&csf=1&web=1&e=gBcxqX",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "project",
+      "name": "Cyber Project",
+      "codes": "BSBINS401, VU23219, VU23220, VU23221",
+      "labsFolder": "https://tafensw-my.sharepoint.com/:f:/r/personal/pravesh_dahal2_tafensw_edu_au/Documents/2.%20Cert%20IV%20Cyber-%20Everything/2.%20Labs/5.%20Cyber%20Project_Cloudlabs?d=wed4ddaa069e14e32906aaec843300535&csf=1&web=1&e=rS5yu9",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "wit",
+      "name": "Self paced units",
+      "short": "WIT",
+      "codes": "ICTICT443, BSBWHS309, VU23223",
+      "labsFolder": "",
+      "assessmentFolder": ""
+    },
+    {
+      "id": "general",
+      "name": "General",
+      "codes": ""
+    }
+  ],
+  "tryhackme": {
+    "How to use TryHackMe": "https://tryhackme.com/room/howtousetryhackme",
+    "OpenVPN": "https://tryhackme.com/room/openvpn",
+    "Starting Out In Cyber Sec": "https://tryhackme.com/room/startingoutincybersec",
+    "Learning Cyber Security": "https://tryhackme.com/room/beginnerpathintro",
+    "Security Awareness": "https://tryhackme.com/room/securityawarenessintro",
+    "Common Attacks": "https://tryhackme.com/room/commonattacks",
+    "Offensive Security Intro": "https://tryhackme.com/room/offensivesecurityintro",
+    "Introductory Networking": "https://tryhackme.com/room/introtonetworking",
+    "What is Networking?": "https://tryhackme.com/room/whatisnetworking",
+    "Operating Systems: Introduction": "https://tryhackme.com/room/operatingsystemsintroduction",
+    "Traffic Analysis Essentials": "https://tryhackme.com/room/trafficanalysisessentials",
+    "CyberChef: The Basics": "https://tryhackme.com/room/cyberchefbasics",
+    "Linux Fundamentals Part 1": "https://tryhackme.com/room/linuxfundamentalspart1",
+    "Vulnerabilities 101": "https://tryhackme.com/room/vulnerabilities101",
+    "Vulnerabilites 101": "https://tryhackme.com/room/vulnerabilities101",
+    "Security Engineer Intro": "https://tryhackme.com/room/securityengineerintro",
+    "Pentesting Fundamentals": "https://tryhackme.com/room/pentestingfundamentals",
+    "The Hacker Methodology": "https://tryhackme.com/room/hackermethodology",
+    "Nmap": "https://tryhackme.com/room/furthernmap",
+    "RustScan": "https://tryhackme.com/room/rustscan",
+    "Metasploit: Introduction": "https://tryhackme.com/room/metasploitintro",
+    "Ice": "https://tryhackme.com/room/ice",
+    "Hydra": "https://tryhackme.com/room/hydra",
+    "Blue": "https://tryhackme.com/room/blue",
+    "Geolocating Images": "https://tryhackme.com/room/geolocatingimages",
+    "Wifi Hacking 101": "https://tryhackme.com/room/wifihacking101",
+    "Wi-Fi Fundamentals and Reconnaissance": "https://tryhackme.com/room/wififundamentalsandrecon",
+    "HTTP in detail": "https://tryhackme.com/room/httpindetail",
+    "Web Application Security": "https://tryhackme.com/room/introwebapplicationsecurity",
+    "Introduction to SIEM": "https://tryhackme.com/room/introtosiem",
+    "Introduction to OWASP ZAP": "https://tryhackme.com/room/learnowaspzap",
+    "Intro to Logs": "https://tryhackme.com/room/introtologs",
+    "Cryptography Basics": "https://tryhackme.com/room/cryptographybasics",
+    "Junior Security Analyst Intro": "https://tryhackme.com/room/jrsecanalystintrouxo",
+    "Splunk: Exploriing SPL": "https://tryhackme.com/room/splunkexploringspl",
+    "Splunk: Exploring SPL": "https://tryhackme.com/room/splunkexploringspl",
+    "Burp Suite: Repeater": "https://tryhackme.com/room/burpsuiterepeater",
+    "SQLMAP": "https://tryhackme.com/room/sqlmap",
+    "NoSQL Injection Basics": "https://tryhackme.com/room/nosqlinjectiontutorial",
+    "Corridor": "https://tryhackme.com/room/corridor",
+    "Neighbour": "https://tryhackme.com/room/neighbour",
+    "OWASP Broken Access Control": "https://tryhackme.com/room/owaspbrokenaccesscontrol",
+    "SOC L1 Alert Reporting": "https://tryhackme.com/room/socl1alertreporting",
+    "Intro to Cyber Threat Intel": "https://tryhackme.com/room/cyberthreatintel",
+    "Python Basics": "https://tryhackme.com/room/pythonbasics",
+    "Preparation": "https://tryhackme.com/room/preparation",
+    "IR Playbooks": "https://tryhackme.com/room/irplaybooks",
+    "Nessus": "https://tryhackme.com/room/rpnessusredux",
+    "sudo security bypass": "https://tryhackme.com/room/sudovulnsbypass",
+    "Bolt": "https://tryhackme.com/room/bolt",
+    "OpenVAS": "https://tryhackme.com/room/openvas",
+    "Easy Peasy": "https://tryhackme.com/room/easypeasyctf",
+    "Brooklyn Nine Nine": "https://tryhackme.com/room/brooklynninenine",
+    "Caido: The Basics": "https://tryhackme.com/room/caidobasics"
+  },
+  "linkNames": {
+    "https://tryhackme.com/": "TryHackMe website",
+    "https://skillsforall.com/": "Cisco Skills for All",
+    "https://linuxjourney.com/": "Linux Journey",
+    "https://ubuntu.com/tutorials/command-line-for-beginners#1-overview": "Ubuntu tutorial: The Linux command line for beginners",
+    "https://learningcontent.cisco.com/games/binary/index.html": "Cisco Binary Game",
+    "https://www.subnetting.net/Subnetting.aspx?mode=practice": "Subnetting.net: Subnetting practice",
+    "https://www.quackit.com/database/tutorial/what_is_a_database.cfm": "Quackit: What is a Database?",
+    "https://sqlbolt.com/": "SQLBolt: Interactive SQL lessons",
+    "https://www.isdecisions.com/user-security-awareness-game/": "IS Decisions: User Security Awareness Game",
+    "http://www.pentest-standard.org/index.php/Main_Page": "Penetration Testing Execution Standard (PTES)",
+    "https://www.computersecuritystudent.com/HOME/index.html": "Computer Security Student | Cyber Security Lessons, Tutorials, and Training",
+    "https://www.phishingbox.com/phishing-iq-test/quiz.php?reset=1": "PhishingBox: Phishing IQ Test",
+    "https://www.keepersecurity.com/blog/2023/08/04/understanding-rockyou-txt-a-tool-for-security-and-a-weapon-for-hackers/": "Keeper Security: Understanding RockYou.txt",
+    "https://howdns.works/": "How DNS Works (illustrated guide)",
+    "https://howhttps.works/why-do-we-need-https/": "How HTTPS Works: Why do we need HTTPS?",
+    "https://www.microsoft.com/en-au/security/business/security-101/what-is-siem": "Microsoft Security 101: What is SIEM?",
+    "https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data": "PortSwigger lab: SQL injection, retrieve hidden data",
+    "https://portswigger.net/web-security/sql-injection/lab-login-bypass": "PortSwigger lab: SQL injection, login bypass",
+    "https://www.linkedin.com/learning/incident-handling-process-cybersecurity-labs-powered-by-hack-the-box?u=57684225": "LinkedIn Learning: Incident Handling Process (Cybersecurity Labs powered by Hack The Box)"
+  },
+  "clusters": [
+    {
+      "name": "Fundamentals of Cyber Security",
+      "short": "FoCS",
+      "unit": "fund",
+      "units": [
+        {
+          "code": "VU23213",
+          "title": "Utilise basic network concepts and protocols required in cyber security"
+        },
+        {
+          "code": "VU23214",
+          "title": "Configure and secure networked end points"
+        },
+        {
+          "code": "VU23217",
+          "title": "Recognise the need for cyber security in an organisation"
+        }
+      ]
+    },
+    {
+      "name": "Network and Web Penetration Testing",
+      "short": "NWPT",
+      "unit": "pentest",
+      "units": [
+        {
+          "code": "VU23215",
+          "title": "Test concepts and procedures for cyber security"
+        },
+        {
+          "code": "VU23222",
+          "title": "Expose website security vulnerabilities"
+        }
+      ]
+    },
+    {
+      "name": "Network Security and Data Analysis",
+      "short": "NSDA",
+      "unit": "nsda",
+      "units": [
+        {
+          "code": "VU23216",
+          "title": "Perform basic cyber security data analysis"
+        },
+        {
+          "code": "VU23218",
+          "title": "Implement network security infrastructure for an organisation"
+        }
+      ]
+    },
+    {
+      "name": "Cyber Project",
+      "unit": "project",
+      "units": [
+        {
+          "code": "BSBINS401",
+          "title": "Analyse and present research information"
+        },
+        {
+          "code": "VU23219",
+          "title": "Manage the security infrastructure for the organisation"
+        },
+        {
+          "code": "VU23220",
+          "title": "Develop and carry out a cyber security industry project"
+        },
+        {
+          "code": "VU23221",
+          "title": "Evaluate and test an incident response plan for an enterprise"
+        }
+      ]
+    },
+    {
+      "name": "Automate Penetration Testing",
+      "unit": "automate",
+      "units": [
+        {
+          "code": "ICTPRG434",
+          "title": "Automate Processes"
+        },
+        {
+          "code": "VU23226",
+          "title": "Test concepts and procedures for cyber exploitation"
+        }
+      ]
+    },
+    {
+      "name": "Working in IT and Policy",
+      "short": "WIT",
+      "unit": "wit",
+      "selfPaced": true,
+      "units": [
+        {
+          "code": "ICTICT443",
+          "title": "Work collaboratively in the ICT industry"
+        },
+        {
+          "code": "VU23223",
+          "title": "Apply cyber security legislation, privacy and ethical practices"
+        },
+        {
+          "code": "BSBWHS309",
+          "title": "Contribute effectively to WHS communication and consultation processes"
+        }
+      ]
+    }
+  ],
+  "version": "1.3 (draft)",
+  "updated": "2026-12-11",
+  "course": {
+    "title": "22603VIC - Cert IV in Cyber Security (Part time)",
+    "intake": "Part-time · Semester 1, 2027 · Planning draft",
+    "location": "Meadowbank",
+    "start": "2027-02-01",
+    "end": "2027-06-20",
+    "classDays": [
+      "Wed",
+      "Sat"
+    ],
+    "platform": {
+      "name": "TDC learning platform",
+      "url": "https://www.studytafensw.edu.au/"
+    },
+    "submit": {
+      "name": "studytafensw.edu.au",
+      "url": "https://www.studytafensw.edu.au/"
+    },
+    "mode": "Part-time",
+    "classTimes": "Wed 6:00–9:00pm · Sat 10:00am–1:00pm and 1:30–4:30pm"
+  },
+  "holidays": [
+    {
+      "date": "2027-03-27",
+      "name": "Easter Saturday"
+    }
+  ],
+  "breaks": [
+    {
+      "name": "Term break",
+      "start": "2027-04-12",
+      "end": "2027-04-25"
+    }
+  ],
+  "assessments": [
+    {
+      "title": "ICTICT443 Work collaboratively in the ICT industry",
+      "unit": "wit",
+      "due": "2027-03-14",
+      "note": "Sunday 14 March, 11:59pm"
+    },
+    {
+      "title": "Fundamentals of Cyber Security",
+      "unit": "fund",
+      "due": "2027-03-28",
+      "note": "Sunday 28 March, 11:59pm"
+    },
+    {
+      "title": "VU23223 Apply cyber security legislation, privacy and ethical practices",
+      "unit": "wit",
+      "due": "2027-05-30",
+      "note": "Sunday 30 May, 11:59pm"
+    },
+    {
+      "title": "Network and Web Pentesting",
+      "unit": "pentest",
+      "due": "2027-06-09",
+      "note": "Wednesday 9 June, 11:59pm"
+    },
+    {
+      "title": "Network Security and Data Analysis",
+      "unit": "nsda",
+      "due": "2027-06-13",
+      "note": "Sunday 13 June, 11:59pm"
+    }
+  ],
+  "sessions": [
+    {
+      "date": "2027-02-03",
+      "unit": "fund",
+      "topics": "Orientation\nCourse Overview\nTeams Access\nTDC Access\nIntroduction (Knowing each other)\n\nSign Up - TryHackMe  (https://tryhackme.com/)\nSign Up - Skillsforall (https://skillsforall.com/)",
+      "activities": "",
+      "homework": "How to use TryHackMe (TryHackMe)\nOpenVPN (TryHackMe)\nStarting Out In Cyber Sec (TryHackMe)\nLearning Cyber Security (TryHackMe)\nSecurity Awareness (TryHackMe)\nCommon Attacks (TryHackMe)\nOffensive Security Intro (TryHackMe)\nIntroduction to Cybersecurity (Skillsforall)",
+      "title": "Orientation",
+      "tag": "Wed 6:00–9:00pm · 3 h · FT Mon 01 Feb (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-06",
+      "unit": "fund",
+      "topics": "Topic 1- Cyber Security in organisations\nTopic 2- PC Components\nTopic 3- Virtualisation\n\n--------\n\nWhat is Virtualisation?\nHypervisor\nVirtualBoX\nCloudlabs\nNetwork Adapter (VirtualBox)\nCloning\nImport and Export OVA\nGuest Additions",
+      "activities": "C1T3L1 - Installing VBOX on Windows\nC1T3L2 - Creating NatNetwork in VBOX - Windows\nC1T3L5 - Installing Kali using ISO in VBOX",
+      "homework": "C1T3L8 - Cloning VM in VBOX\nC1T3L9 - Exporting and Importing OVA to VBOX\nC1T3L3 - Installing Windows 10 in VBOX\nC1T3L4 - Installing Guest Additions on Windows 10\nC1T3L6 - Installing Debian using ISO in VBOX\nC1T3L7 - Installing Guest Additions on Debian\n\nComplete the 1st Quiz of Fundamentals of cyber Security\n\nPart 3: Practical Demonstration of Virtualisation\nTask 1  ( a & b)\nTask 2 ( a & b)\n\nPre reading: Topic 4- Windows Operating System",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 02 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-02-10",
+      "unit": "fund",
+      "topics": "Topic 3- Virtualisation (continued)\nTopic 4- Windows Operating System",
+      "activities": "",
+      "homework": "Operating Systems: Introduction (TryHackMe)",
+      "tag": "Wed 6:00–9:00pm · 3 h · FT Tue 02 Feb (virtualisation) + FT Thu 04 Feb (Topic 4)",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-13",
+      "unit": "fund",
+      "topics": "Topic 5- Linux Operating System (Part 1)\n------------\nHistory\nKernel & Shells\nDistributions\nFilesystem Hierarchical system(FHS)\nWorking with files",
+      "activities": "C1T5L1 - Files Linux\n\nComplete\n\nModule: Getting Started and Command Line from\nhttps://linuxjourney.com/",
+      "homework": "The Linux Command line for beginners:\nhttps://ubuntu.com/tutorials/command-line-for-beginners#1-overview",
+      "tag": "Sat 10:00am–1:00pm · 3 h · FT Thu 04 Feb (Linux Part 1)",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-13",
+      "unit": "fund",
+      "topics": "Topic 5- Linux Operating System (Part 2)\n---------\nCreating Users\nPermission/ Ownerships\nWildcards & Grep",
+      "activities": "C1T5L2 - Own Prems  Linux\nC1T5L3 - Wildcards Linux Commands\n\nPart 3: Practical Demonstration of Virtualisation\nTask 2  (c)\nTask 3  (a)",
+      "homework": "Linux Fundamentals Part 1 (TryHackMe)\n\nChallenge:\nFirst Grep (PicoCTF)\nFirst Find (PicoCTF)",
+      "tag": "Sat 1:30–4:30pm · 3 h · FT Thu 11 Feb (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-17",
+      "unit": "fund",
+      "topics": "Topic 5- Linux Operating System (Part 3)\n---------\nSoftware Management\nCron\nCompression and Archive",
+      "activities": "",
+      "homework": "Challenge:\nBig Zip (PicoCTF)\n\nOverTheWire Bandit challenge (Level 1-12)",
+      "tag": "Wed 6:00–9:00pm · 3 h · FT Thu 18 Feb (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-20",
+      "unit": "fund",
+      "topics": "Topic 6- Networking (Part 1)\n-----------\nWhat is a network?\nTypes of network.\nTypes of network topology.\nEthernet,IP,MAC\nOSI and TCP/IP\nClient/Server & Client/Client Security issues\nPacket tracer",
+      "activities": "Packet tracer Exercise:\nTask 0, Task 1, Task 2, Task 3, Task 4",
+      "homework": "Introductory Networking (TryHackMe)\nWhat is Networking? (TryHackMe)\n\nComplete Part 1\nTopic 1, Topic 2, Topic 3, Topic 4",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Mon 08 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-02-24",
+      "unit": "pentest",
+      "topics": "Topic 1- Introduction to Ethical Hacking\nTopic 2- Cyber Securtiy Threats\n\nPenetration Testing Execution Standard (PTES)\nInformation Systems Security Assessment Framework (ISSAF)",
+      "activities": "https://www.isdecisions.com/user-security-awareness-game/\n\nhttp://www.pentest-standard.org/index.php/Main_Page\n\nhttps://www.computersecuritystudent.com/HOME/index.html",
+      "homework": "Vulnerabilities 101 (TryHackMe)\nSecurity Engineer Intro (TryHackMe)\nPentesting Fundamentals (TryHackMe)\nThe Hacker Methodology (TryHackMe)\n\nDarknet Diaries - Episode 59 (The Courthouse)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 25 Feb",
+      "hours": 3
+    },
+    {
+      "date": "2027-02-27",
+      "unit": "fund",
+      "topics": "Topic 6- Networking (Part 2)\n----------\nPort Numbers, Loopback, ARP\nICMP,Telnet, SSH, DHCP, DNS,SMB\n----------------\nNumber Conversion\nSubnetting",
+      "activities": "C1T6L1- Network Connectivity\nC1T6L2- Configure  RD Linux Win\nTask 5 - Worksheet- hex2dec2bin\n\nTask 6 - Worksheet -IP Addresses and Subnetting\n\nhttps://learningcontent.cisco.com/games/binary/index.html\n\nhttps://www.subnetting.net/Subnetting.aspx?mode=practice",
+      "homework": "Part 3: Practical Demonstration of Virtualisation\nTask 2 (d)\nTask 3  (b)",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 09 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-03-03",
+      "unit": "pentest",
+      "topics": "Topic 3- Network Testing Lab\nTopic 4- Remote Shells  (part  1)",
+      "activities": "Setting up testing environment (Meta and Kali)\nC2T04L1 -  NetCat_RemoteShell",
+      "homework": "",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 25 Feb",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-06",
+      "unit": "fund",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Topic 6 Part 3 - Subnetting continued",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · part-time only",
+      "hours": 6
+    },
+    {
+      "date": "2027-03-10",
+      "unit": "pentest",
+      "topics": "Topic 5- Reconnaissance  and  Enumeration\n--------\n- Explain Reconnaissance (Nmap)\n- PythonNmap",
+      "activities": "C2T05L1 -  NmapEnumeration\nC2T06L3 - PythonNmap",
+      "homework": "Nmap (TryHackMe)\nRustScan (TryHackMe)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 04 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-13",
+      "unit": "fund",
+      "topics": "Topic 7- Network troubleshooting and testing",
+      "activities": "C1T7L0 - Wireshark Introduction Lab v1.1\nC1T7L1- Wireshark Activity 1\nC1T7L2 - Wireshark Activity 2",
+      "homework": "Traffic Analysis Essentials (TryHackMe)\nCyberChef: The Basics (TryHackMe)",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Mon 15 Feb (Topic 7)",
+      "hours": 6
+    },
+    {
+      "date": "2027-03-17",
+      "unit": "pentest",
+      "topics": "Topic 6 -  Gaining access & Exploitation (Part 1)\n--------\n- Explaning Vsftpd\n- Intro to Metasploit",
+      "activities": "C2T06L1 - ExploitMetasploitable2\nC2T06L2 - Metasploit\n\nComplete the 1st Quiz of Network and Wen Pentesting",
+      "homework": "Metasploit: Introduction (TryHackMe)\nIce (TryHackMe)\n\nDarknet Diaries - Episode 6 (The Beirut Bank Job)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 04 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-20",
+      "unit": "fund",
+      "topics": "Topic 8: Internet of Things (IoT)",
+      "activities": "C1T8L1_IoTnetworks",
+      "homework": "",
+      "tag": "Sat 10:00am–1:00pm · 3 h · FT Mon 15 Feb (Topic 8)",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-20",
+      "unit": "fund",
+      "topics": "Assessment support",
+      "activities": "Fundamentals of Cyber\nPart 1: Presentation in class",
+      "homework": "Complete Assessment Quiz",
+      "tag": "Sat 1:30–4:30pm · 3 h · FT Mon 15 Feb (assessment part)",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-24",
+      "unit": "pentest",
+      "topics": "Topic 6 -  Gaining access & Exploitation (Part 2)\n----------\n- What is Brute force?\n- Social engineering attacks",
+      "activities": "C2T06L4 - BruteForceAttack\nC2T06L5 - Social Engineering Attack\n\nhttps://www.phishingbox.com/phishing-iq-test/quiz.php?reset=1\n\nNetwork and webpentesting Assessment explanation",
+      "homework": "Hydra (TryHackMe)\nBlue (TryHackMe)\nGeolocating Images (TryHackMe)\n\nDarknet Diaries - Episode 33 (RockYou)\nDarknet Diaries - Episode 26 (IRS)\n\nhttps://www.keepersecurity.com/blog/2023/08/04/understanding-rockyou-txt-a-tool-for-security-and-a-weapon-for-hackers/",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 11 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-03-31",
+      "unit": "pentest",
+      "topics": "Topic 6 -  Gaining access & Exploitation (Part 3)\n----------\n- What is TCP SYN & related attacks?\n- What is ARP,DNS & related attacks?",
+      "activities": "C2T06L6 - TCP SYN Flood Attacks\nC2T06L7- ARP_DNS Cachepoision\n\nhttps://howdns.works/",
+      "homework": "",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 11 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-04-03",
+      "unit": "fund",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / general questions",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · part-time only",
+      "hours": 6
+    },
+    {
+      "date": "2027-04-07",
+      "unit": "pentest",
+      "topics": "Topic 7- Wireless Testing",
+      "activities": "TryHackMe: Wifi Hacking 101 (Aircrackng/wavemon)\nTryHackMe: Wi-Fi Fundamentals and Reconnaissance",
+      "homework": "Basic CTF Challenges (Link to be provided)\n\nIntroduction to  SIEM (TryHackMe)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 18 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-04-10",
+      "unit": "nsda",
+      "topics": "Topic 1- Securing Network Devices",
+      "activities": "C3T01L0- ConfigSwitchSetts\nC3T01L1- ConfigRouterSetts\nC3T01L2- ConfigSecurePass_SSH\nC3T01L3_WLANSetup\n\nComplete the 1st Quiz of Network Sec and Data analysis",
+      "homework": "Complete Part 1: Task 1\n Questions 1.1, 1.2, 2.1,2.2",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 16 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-04-28",
+      "unit": "pentest",
+      "topics": "Topic 8- Introduction to web pentesting\nTopic 9- Web Framework and Stacks\nTopic 10- HTTP\nTopic 11- Web app testing",
+      "activities": "C2T10L1- HTTPmethods\nhttps://howhttps.works/why-do-we-need-https/\nHTTP in detail (TryHackMe)\nWeb Application Security (TryHackMe)",
+      "homework": "Introduction to OWASP ZAP (TryHackMe)\n\nDarknet Diaries - Episode 84 (Jet-setters)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 18 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-01",
+      "unit": "nsda",
+      "topics": "Topic 2- Data and Database Concepts\nTopic 3- Databases as a repository for data",
+      "activities": "C3T03L1 - MariaDB_InstConfig\nC3T03L2- MongoDB_InstConfig\n\nhttps://www.quackit.com/database/tutorial/what_is_a_database.cfm\n\nhttps://sqlbolt.com/ => Please complete Lessons 1 to 5 and 12 to 18 Only",
+      "homework": "Complete Part 1: Task 2: Structured and unstructured database setup",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Mon 22 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-05-05",
+      "unit": "pentest",
+      "topics": "Topic 12- Interception and manipulation with web proxy",
+      "activities": "C2T12L1- SpiderProxyIntercept",
+      "homework": "Burp Suite: Repeater (TryHackMe)\nCaido: The Basics (TryHackMe)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 25 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-08",
+      "unit": "nsda",
+      "topics": "Topic 4- Identity and Access Management (IAM)",
+      "activities": "C3T04L1- ConfigAAACisctoRtr",
+      "homework": "Complete Part 1: Task 1\nQuestions 1.3, 1.4",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 23 Feb",
+      "hours": 6
+    },
+    {
+      "date": "2027-05-12",
+      "unit": "pentest",
+      "topics": "Topic 13- Enumerating the web app",
+      "activities": "C2T13L1- NiktoWebEnumeration",
+      "homework": "",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 25 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-15",
+      "unit": "nsda",
+      "topics": "Topic 5- System logs",
+      "activities": "C3T05L1_WindowsFW\nC3T05L2_LogANAChallenge",
+      "homework": "Intro to Logs (TryHackMe)\n\nComplete Part 1: Task 3\nQuestions 3.4",
+      "tag": "Sat 10:00am–1:00pm · 3 h · FT Mon 01 Mar (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-15",
+      "unit": "nsda",
+      "topics": "Topic 6- Network Access Control Features  (Firewalls)",
+      "activities": "C3T06L1_ACL\nC3T06L2_Firewall_pfSense",
+      "homework": "",
+      "tag": "Sat 1:30–4:30pm · 3 h · FT Tue 02 Mar (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-19",
+      "unit": "pentest",
+      "topics": "Topic 14- Cross-Site Scripting (XSS)",
+      "activities": "C2T14L1- XSS_Attacks",
+      "homework": "",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Tue 30 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-22",
+      "unit": "nsda",
+      "topics": "Topic 6- Network Access Control Features  (Proxy)",
+      "activities": "C3T06L4_Squid_Proxy_pfSense",
+      "homework": "Complete Part 1: Task 3:\nQuestions 3.1, 3.2, 3.3, 3.5\n\nComplete Part 1: Task 4: Proxy Server",
+      "tag": "Sat 10:00am–1:00pm · 3 h · FT Mon 08 Mar (6 h) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-22",
+      "unit": "nsda",
+      "topics": "Topic 6- Network Access Control Features  (IDS/IPS)",
+      "activities": "C3T06L3_Suricata_IDS_IPS_pfSense\nC3T06L5_ZoneBasedPolicyFW",
+      "homework": "",
+      "tag": "Sat 1:30–4:30pm · 3 h · FT Tue 09 Mar and Mon 15 Mar (same IDS/IPS content) in 3 h",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-26",
+      "unit": "pentest",
+      "topics": "Topic 15- SQLi",
+      "activities": "C2T15L1- SQLi_InjectAttacks",
+      "homework": "SQLMAP (TryHackMe)\nNoSQL Injection Basics (TryHackMe)\n\nhttps://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data\n\nhttps://portswigger.net/web-security/sql-injection/lab-login-bypass",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Tue 30 Mar",
+      "hours": 3
+    },
+    {
+      "date": "2027-05-29",
+      "unit": "nsda",
+      "topics": "Topic 7- Cryptography\nTopic 8- Virtual Priave Networks (VPN)",
+      "activities": "C3T07L1_SSH_SrvSetup\nC3T08L1_VPN_RemoteAccess_pfSense\nC3T08L2_VPN_Site2Site_pfSense\n\nCryptography Basics (TryHackMe)\n\nDarknet Diaries - Episode 3 ( DIGINOTAR, YOU ARE THE WEAKEST LINK, GOOD BYE!)",
+      "homework": "Complete Part 2: Task 1:\nQuestions 1.1, 1.2, 1.3\n\nComplete Part 2: Task 2:\nQuestions 2.1, 2.2\n\nIntroduction to SIEM (TryHackMe)",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 16 Mar",
+      "hours": 6
+    },
+    {
+      "date": "2027-06-02",
+      "unit": "pentest",
+      "topics": "Topic 16- IDOR\nTopic 17- Cookies",
+      "activities": "C2T16L1- IDOR_attacks\nC2T17L1- WebAuth_SessionSecurity",
+      "homework": "Corridor (TryHackMe)\nNeighbour (TryHackMe)\nOWASP Broken Access Control (TryHackMe)",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 01 Apr",
+      "hours": 3
+    },
+    {
+      "date": "2027-06-05",
+      "unit": "nsda",
+      "topics": "Part 1\n\nTopic 9- SIEM\nTopic 10- Splunk",
+      "activities": "C3T10L1_Splunk_InstConfig\nC3T10L2_ImportSplunkDataset\nC3T10L3_SplunkTraining\n\nhttps://www.microsoft.com/en-au/security/business/security-101/what-is-siem\n\nJunior Security Analyst Intro (TryHackMe)\nIntroduction to  SIEM (TryHackMe)\nSplunk: Exploriing SPL (TryHackMe)",
+      "homework": "Complete Part 3: Task 1 -  Data analysis case study",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Mon 22 Mar",
+      "hours": 6
+    },
+    {
+      "date": "2027-06-09",
+      "unit": "pentest",
+      "topics": "Topic 18- Remote shells (part 2)\nTopic 19- Reporting",
+      "activities": "C2T18L1- PHP_ReverseShellAttack",
+      "homework": "",
+      "tag": "Wed 6:00–9:00pm · 3 h · from FT Thu 01 Apr",
+      "hours": 3
+    },
+    {
+      "date": "2027-06-12",
+      "unit": "nsda",
+      "topics": "Part 2\n\nTopic 9- SIEM\nTopic 10- Splunk",
+      "activities": "C3T10L1_Splunk_InstConfig\nC3T10L2_ImportSplunkDataset\nC3T10L3_SplunkTraining\n\nJunior Security Analyst Intro (TryHackMe)\nIntroduction to  SIEM (TryHackMe)\nSplunk: Exploriing SPL (TryHackMe)",
+      "homework": "Complete Part 3: Task 1 -  Data analysis case study",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · FT Tue 23 Mar",
+      "hours": 6
+    },
+    {
+      "date": "2027-06-16",
+      "unit": "pentest",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / general questions",
+      "tag": "Wed 6:00–9:00pm · 3 h · part-time only",
+      "hours": 3
+    },
+    {
+      "date": "2027-06-19",
+      "unit": "nsda",
+      "topics": "",
+      "activities": "",
+      "homework": "",
+      "title": "Resubmission support / general questions",
+      "tag": "Sat all day: 10:00am–1:00pm and 1:30–4:30pm · 6 h · part-time only",
+      "hours": 6
+    }
+  ],
+  "unscheduled": [],
+  "planSummary": {
+    "fund": {
+      "available": 57,
+      "planned": 57,
+      "spare": 0,
+      "ft_hours": 48,
+      "left_out": 0
+    },
+    "pentest": {
+      "available": 45,
+      "planned": 45,
+      "spare": 0,
+      "ft_hours": 42,
+      "left_out": 0
+    },
+    "nsda": {
+      "available": 54,
+      "planned": 54,
+      "spare": 0,
+      "ft_hours": 66,
+      "left_out": 0
+    }
+  }
+}
