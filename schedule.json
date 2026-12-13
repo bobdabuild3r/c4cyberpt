@@ -240,7 +240,7 @@
       ]
     }
   ],
-  "version": "1.8",
+  "version": "2.0",
   "updated": "2026-12-13",
   "course": {
     "title": "22603VIC - Cert IV in Cyber Security (Part time)",
@@ -283,31 +283,36 @@
       "title": "ICTICT443 Work collaboratively in the ICT industry",
       "unit": "wit",
       "due": "2027-03-14",
-      "note": "Sunday 14 March, 11:59 PM"
+      "note": "Sunday 14 March, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=23636#unitassessment"
     },
     {
       "title": "Fundamentals of Cyber Security",
       "unit": "fund",
       "due": "2027-03-28",
-      "note": "Sunday 28 March, 11:59 PM"
+      "note": "Sunday 28 March, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=23602#unitassessment"
     },
     {
       "title": "VU23223 Apply cyber security legislation, privacy and ethical practices",
       "unit": "wit",
       "due": "2027-05-30",
-      "note": "Sunday 30 May, 11:59 PM"
+      "note": "Sunday 30 May, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=23634#unitassessment"
     },
     {
       "title": "Network and Web Pentesting",
       "unit": "pentest",
       "due": "2027-06-09",
-      "note": "Wednesday 9 June, 11:59 PM"
+      "note": "Wednesday 9 June, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=21180#unitassessment"
     },
     {
       "title": "Network Security and Data Analysis",
       "unit": "nsda",
       "due": "2027-06-13",
-      "note": "Sunday 13 June, 11:59 PM"
+      "note": "Sunday 13 June, 11:59 PM",
+      "submitUrl": "https://www.studytafensw.edu.au/unit?id=23603#unitassessment"
     }
   ],
   "sessions": [
