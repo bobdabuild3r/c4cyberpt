@@ -240,8 +240,8 @@
       ]
     }
   ],
-  "version": "1.7",
-  "updated": "2026-12-11",
+  "version": "1.8",
+  "updated": "2026-12-13",
   "course": {
     "title": "22603VIC - Cert IV in Cyber Security (Part time)",
     "intake": "Part-time · Semester 1, 2027",
@@ -261,7 +261,9 @@
       "url": "https://www.studytafensw.edu.au/"
     },
     "mode": "Part-time",
-    "classTimes": "Wed 6:00 PM – 9:00 PM · Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM"
+    "classTimes": "Wed 6:00 PM – 9:00 PM · Sat 10:00 AM – 1:00 PM and 1:30 PM – 4:30 PM",
+    "siteTheme": "pt1",
+    "siteLabel": "Part-time · Semester 1"
   },
   "holidays": [
     {
@@ -323,8 +325,8 @@
       "date": "2027-02-06",
       "unit": "fund",
       "topics": "Introduction (Knowing each other)\n\nSign Up - TryHackMe  (https://tryhackme.com/)\nSign Up - Skillsforall (https://skillsforall.com/)",
-      "activities": "",
-      "homework": "How to use TryHackMe (TryHackMe)\nOpenVPN (TryHackMe)\nStarting Out In Cyber Sec (TryHackMe)\nLearning Cyber Security (TryHackMe)\nSecurity Awareness (TryHackMe)\nCommon Attacks (TryHackMe)\nOffensive Security Intro (TryHackMe)\nIntroduction to Cybersecurity (Skillsforall)",
+      "activities": "How to use TryHackMe (TryHackMe)\nOpenVPN (TryHackMe)\nStarting Out In Cyber Sec (TryHackMe)",
+      "homework": "Learning Cyber Security (TryHackMe)\nSecurity Awareness (TryHackMe)\nCommon Attacks (TryHackMe)\nOffensive Security Intro (TryHackMe)\nIntroduction to Cybersecurity (Skillsforall)",
       "tag": "Sat 10:00 AM – 1:00 PM",
       "hours": 3
     },
